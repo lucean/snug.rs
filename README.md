@@ -1,2 +1,2 @@
 # snug.rs
-A cosy work environment
+A cosy terminal work environment for `zellij`
